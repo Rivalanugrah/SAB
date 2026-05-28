@@ -1,0 +1,35 @@
+name: budgetin
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+2
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Format Rupiah dan tanggal
+  intl: ^0.20.2
+
+  # Visualisasi chart
+  fl_chart: ^1.2.0
+
+  # Icon iOS
+  cupertino_icons: ^1.0.8
+
+  # Hive Database
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
